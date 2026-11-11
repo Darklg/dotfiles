@@ -38,6 +38,9 @@ alias pavi='pbpaste | vim -';
 # Alias Services Web
 alias ip='dig +short myip.opendns.com @resolver1.opendns.com'
 
+# TMUX
+alias two_tabs='tmux new-session \; split-window -h \; select-pane -L';
+
 # Dates
 alias now='date +"%T';
 alias nowdate='date +"%d-%m-%Y"';
