@@ -61,6 +61,7 @@ brew install --cask coconutbattery;
 brew install --cask handbrake;
 brew install --cask keyboardcleantool;
 brew install --cask kdrive;
+brew install --cask little-snitch;
 brew install --cask maestral;
 brew install --cask obsidian;
 brew install --cask onyx;
