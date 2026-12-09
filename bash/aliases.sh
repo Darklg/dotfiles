@@ -227,5 +227,5 @@ qwen_summarize_call() {
         return 1
     fi
 
-    ollama run qwen3:14b "$_DOTFILE_CALL_SUMMARY_PROMPT" < "$file"
+    ollama run qwen3.8:27b "$_DOTFILE_CALL_SUMMARY_PROMPT" < "$file"
 }
