@@ -220,6 +220,13 @@ claude_summarize_call() {
     claude -p "$_DOTFILE_CALL_SUMMARY_PROMPT" < "$file"
 }
 
+claude_random() {
+    mkdir -p ~/websites/tmp || return 1
+    local dir
+    dir=$(mktemp -d ~/websites/tmp/"$(date +%Y%m%d-%H%M%S)"-XXXXXX) || return 1
+    cd "$dir" && claude "$@"
+}
+
 qwen_summarize_call() {
     local file="$1"
     if [[ -z "$file" || ! -f "$file" ]]; then
